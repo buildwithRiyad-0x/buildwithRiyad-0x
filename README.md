@@ -2,13 +2,12 @@
 
 # Hi there, I'm Riyad Trii 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=IT+Consultant;Applied+AI+%26+Automation;Software+Development;Cloud+Infrastructure+%26+Cybersecurity;Founder+of+Elite+Profits+Inc." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=IT+Consultant;Applied+AI+%26+Automation;Cloud+Infrastructure+%26+Cybersecurity;Software+Development;Business+%26+Digital+Marketing;Founder+of+Elite+Profits+Inc." />
 
 **Building intelligent solutions. Engineering secure systems. Automating complexity.**
 
 ![Location](https://img.shields.io/badge/Location-Montreal%2C%20Canada-0078D4?style=flat-square)
-![Experience](https://img.shields.io/badge/Experience-5%2B%20Years-22C55E?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-AI%20%26%20Technology-8B5CF6?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-AI%2C%20Technology%20%26%20Business-8B5CF6?style=flat-square)
 
 </div>
 
@@ -17,10 +16,11 @@
 ## 👨‍💻 About Me
 
 I'm an IT Consultant, Software Developer and Technology Entrepreneur
-based in Montreal, Canada, with over five years of experience in IT.
+based in Montreal, Canada.
 
 My expertise lies at the intersection of **Applied Artificial Intelligence,
-Software Development, Cloud Infrastructure, Automation and Cybersecurity.**
+Automation, Cloud Infrastructure, Software Development, Cybersecurity,
+Business and Digital Marketing.**
 
 🏛️ I have contributed to secure, enterprise-scale IT environments
 for the **Quebec Ministry of Cybersecurity and Digital Technology (MCN)**
@@ -29,6 +29,9 @@ and the **Quebec healthcare network**.
 🚀 As the founder of **Elite Profits Inc.**, I design and implement
 AI-powered solutions, intelligent automation workflows and software
 applications addressing real-world business challenges.
+
+📈 I also lead the business side of the company, from client acquisition
+and offer design to SEO, Meta Ads and Google Ads campaigns.
 
 🎓 Currently pursuing a Bachelor's degree in Software Engineering
 at École de technologie supérieure (ÉTS).
@@ -63,6 +66,14 @@ strengthen security and deliver measurable business value.
 
 ## 🛠️ Technical Stack
 
+### ☁️ Cloud & Virtualization
+
+<img src="https://skillicons.dev/icons?i=azure,aws,cloudflare" />
+
+![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox)
+![Serverless](https://img.shields.io/badge/Serverless_Architecture-F38020?style=flat-square)
+
 ### 💻 Programming Languages
 
 <img src="https://skillicons.dev/icons?i=python,js,ts,java,php,bash,powershell,html,css" />
@@ -82,24 +93,6 @@ strengthen security and deliver measurable business value.
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb)
 
-### ☁️ Cloud & Virtualization
-
-<img src="https://skillicons.dev/icons?i=azure,aws,cloudflare" />
-
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox)
-![Serverless](https://img.shields.io/badge/Serverless_Architecture-F38020?style=flat-square)
-
-### 🏢 Microsoft Enterprise Infrastructure
-
-![Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge)
-![Intune](https://img.shields.io/badge/Microsoft_Intune-0078D4?style=for-the-badge)
-![SCCM](https://img.shields.io/badge/SCCM_MECM-0078D4?style=for-the-badge)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge)
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
-
 ### 🔐 Cybersecurity & Networking
 
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco)
@@ -116,6 +109,16 @@ strengthen security and deliver measurable business value.
 - Vulnerability Assessment and Penetration Testing
 - Enterprise Network Administration
 
+### 🏢 Microsoft Enterprise Infrastructure
+
+![Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge)
+![Intune](https://img.shields.io/badge/Microsoft_Intune-0078D4?style=for-the-badge)
+![SCCM](https://img.shields.io/badge/SCCM_MECM-0078D4?style=for-the-badge)
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
+
 ### 🐧 Operating Systems
 
 <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,debian,kali,apple" />
@@ -131,10 +134,41 @@ strengthen security and deliver measurable business value.
 
 ---
 
+## 📈 Business & Digital Marketing
+
+### 🧭 Business
+
+- Founding and running a marketing and web development agency
+- Client acquisition, prospecting and cold email outreach
+- Offer design, pricing and client proposals
+- Client relations and project delivery
+- KPI tracking and performance reporting
+
+### 🎯 Digital Marketing
+
+- Meta Ads and Google Ads: campaign creation, management and optimization
+- Copywriting and ad creative, static and video
+- Landing pages and lead generation funnels
+- SEO-first websites, technical SEO and SEO audits
+- Conversion tracking and analytics
+- CRM setup and automated lead follow-up
+- UX/UI design
+
+![Meta Ads](https://img.shields.io/badge/Meta_Ads-0866FF?style=flat-square&logo=meta&logoColor=white)
+![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=flat-square&logo=googleads&logoColor=white)
+![Google Analytics 4](https://img.shields.io/badge/Google_Analytics_4-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
+![Search Console](https://img.shields.io/badge/Search_Console-458CF5?style=flat-square&logo=googlesearchconsole&logoColor=white)
+![SEO](https://img.shields.io/badge/SEO-22C55E?style=flat-square)
+![CRM](https://img.shields.io/badge/CRM-8B5CF6?style=flat-square)
+
+<img src="https://skillicons.dev/icons?i=ps,pr" />
+
+---
+
 ## 💼 Professional Experience
 
 ### 🚀 Elite Profits Inc.
-**Founder | Applied AI, Software Development & Automation**
+**Founder | Applied AI, Automation, Software Development & Digital Marketing**
 
 - Designing and orchestrating multi-agent AI systems.
 - Developing intelligent business automation solutions.
@@ -142,6 +176,8 @@ strengthen security and deliver measurable business value.
 - Building AI-powered web applications and serverless solutions.
 - Designing and managing databases.
 - Developing SEO-first websites and digital acquisition systems.
+- Creating, managing and optimizing Meta Ads and Google Ads campaigns.
+- Leading client acquisition, offers and project delivery.
 - Working with real businesses to solve operational challenges
   through technology.
 
@@ -183,10 +219,10 @@ strengthen security and deliver measurable business value.
 |---|---|
 | 🤖 Artificial Intelligence | Multi-agent systems, RAG, AI assistants |
 | ⚙️ Automation | Intelligent workflows and business processes |
-| 💻 Software Engineering | Web applications, APIs and databases |
 | ☁️ Cloud Infrastructure | Cloud services and serverless applications |
+| 💻 Software Engineering | Web applications, APIs and databases |
 | 🔐 Cybersecurity | Secure infrastructure and identity management |
-| 📈 Business Technology | SEO-first websites and acquisition systems |
+| 📈 Business & Marketing | SEO-first websites, ad campaigns and acquisition systems |
 
 ---
 
