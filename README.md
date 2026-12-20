@@ -207,9 +207,14 @@ strengthen security and deliver measurable business value.
 
 | Qualification | Institution | Status |
 |---|---|---|
-| Bachelor's Degree in Software Engineering | ÉTS Montréal | In Progress |
-| Cisco Certified Network Associate (CCNA) | Cisco | In Progress |
 | Computer Science – Networking & Security | Collège de Rosemont | Graduated – 2021 |
+| Bachelor's Degree in Software Engineering | ÉTS Montréal | In Progress |
+| AZ-104: Azure Administrator | Microsoft | In Progress |
+| MD-102: Endpoint Administrator | Microsoft | In Progress |
+| OSCP (PEN-200) | OffSec | In Progress |
+| WEB-300: Advanced Web Attacks and Exploitation | OffSec | In Progress |
+| BSCP: Burp Suite Certified Practitioner | PortSwigger | In Progress |
+| Cisco Certified Network Associate (CCNA) | Cisco | In Progress |
 
 ---
 
